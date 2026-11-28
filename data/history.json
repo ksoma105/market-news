@@ -2764,7 +2764,7 @@
       "issue_id": "2026-11-28-0700",
       "published_at": "2026-11-28T07:00:00+09:00",
       "topic_count": 6,
-      "html_path": "docs/index.html",
+      "html_path": "docs/archive/2026-11-28-0700.html",
       "topics": [
         "china-state-council-national-team-market-support-20261127",
         "ecb-october-2026-consumer-inflation-expectations-3-5",
@@ -2772,6 +2772,20 @@
         "taiwan-2026-gdp-forecast-13-28-ai-demand",
         "coca-cola-hbc-ccba-75-percent-completion-20261127",
         "sap-sizeable-job-cuts-ai-restructuring-20261127"
+      ]
+    },
+    {
+      "issue_id": "2026-11-29-0700",
+      "published_at": "2026-11-29T07:00:00+09:00",
+      "topic_count": 6,
+      "html_path": "docs/index.html",
+      "topics": [
+        "japan-ad-duties-galvanized-steel-korea-china-20261127",
+        "us-october-2026-goods-trade-deficit-149-5bn",
+        "germany-november-2026-unemployment-3-025m",
+        "boe-bank-capital-requirements-13-percent-20261126",
+        "us-black-friday-online-spending-13-1bn-20261128",
+        "iran-rial-record-low-3m-per-dollar-20261128"
       ]
     }
   ]

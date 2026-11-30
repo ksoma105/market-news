@@ -2778,7 +2778,7 @@
       "issue_id": "2026-11-29-0700",
       "published_at": "2026-11-29T07:00:00+09:00",
       "topic_count": 6,
-      "html_path": "docs/index.html",
+      "html_path": "docs/archive/2026-11-29-0700.html",
       "topics": [
         "japan-ad-duties-galvanized-steel-korea-china-20261127",
         "us-october-2026-goods-trade-deficit-149-5bn",
@@ -2786,6 +2786,21 @@
         "boe-bank-capital-requirements-13-percent-20261126",
         "us-black-friday-online-spending-13-1bn-20261128",
         "iran-rial-record-low-3m-per-dollar-20261128"
+      ]
+    },
+    {
+      "issue_id": "2026-12-01-0700",
+      "published_at": "2026-12-01T07:00:00+09:00",
+      "topic_count": 7,
+      "html_path": "docs/index.html",
+      "topics": [
+        "boj-ueda-december-rate-decision-20261130",
+        "japan-october-2026-industrial-output-minus-1-6",
+        "china-november-2026-official-manufacturing-pmi-49-4",
+        "germany-november-2026-cpi-2-6",
+        "opecplus-2027-output-baselines-deferred-20261129",
+        "clariant-ashland-acquisition-4-7bn-20261130",
+        "us-stocks-november-2026-monthly-losses"
       ]
     }
   ]

@@ -1,53 +1,5 @@
 [
   {
-    "url_normalized": "mof.go.jp/english/policy/customs_tariff/traderemedy/20261127-1_e.html",
-    "title": "日本、韓国・中国産の溶融亜鉛めっき鋼材に最終AD関税",
-    "topic_key": "japan-ad-duties-galvanized-steel-korea-china-20261127",
-    "source": "財務省",
-    "first_seen": "2026-11-29T07:00:00+09:00",
-    "issue": "2026-11-29-0700"
-  },
-  {
-    "url_normalized": "census.gov/econ/indicators/current/index.html",
-    "title": "米国の10月財貿易赤字、1,495億ドルへ拡大",
-    "topic_key": "us-october-2026-goods-trade-deficit-149-5bn",
-    "source": "U.S. Census Bureau",
-    "first_seen": "2026-11-29T07:00:00+09:00",
-    "issue": "2026-11-29-0700"
-  },
-  {
-    "url_normalized": "reuters.com/markets/europe/german-unemployment-rises-more-than-expected-november-2026-11-27",
-    "title": "ドイツ失業者、季節調整後で302万5,000人",
-    "topic_key": "germany-november-2026-unemployment-3-025m",
-    "source": "Reuters",
-    "first_seen": "2026-11-29T07:00:00+09:00",
-    "issue": "2026-11-29-0700"
-  },
-  {
-    "url_normalized": "bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-    "title": "英中銀、主要銀行の資本要件を約13%へ引き下げ",
-    "topic_key": "boe-bank-capital-requirements-13-percent-20261126",
-    "source": "Bank of England",
-    "first_seen": "2026-11-29T07:00:00+09:00",
-    "issue": "2026-11-29-0700"
-  },
-  {
-    "url_normalized": "reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28",
-    "title": "米ブラックフライデーのオンライン支出、131億ドルで過去最高",
-    "topic_key": "us-black-friday-online-spending-13-1bn-20261128",
-    "source": "Reuters",
-    "first_seen": "2026-11-29T07:00:00+09:00",
-    "issue": "2026-11-29-0700"
-  },
-  {
-    "url_normalized": "reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28",
-    "title": "イラン・リアル、1ドル約300万リアルの最安値",
-    "topic_key": "iran-rial-record-low-3m-per-dollar-20261128",
-    "source": "Reuters",
-    "first_seen": "2026-11-29T07:00:00+09:00",
-    "issue": "2026-11-29-0700"
-  },
-  {
     "topic_key": "boj-ueda-december-rate-decision-20261130",
     "url_normalized": "boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
     "title": "日銀総裁、12月会合を含め適切に判断と発言",
@@ -102,5 +54,53 @@
     "source": "Reuters",
     "first_seen": "2026-12-01T07:00:00+09:00",
     "issue": "2026-12-01-0700"
+  },
+  {
+    "topic_key": "japan-q3-2026-corporate-capex-5-4",
+    "url_normalized": "mof.go.jp/english/pri/reference/ssc/r8.7-9.pdf",
+    "title": "日本の7～9月期設備投資、前年比5.4%増",
+    "source": "財務省・Reuters",
+    "first_seen": "2026-12-03T07:00:00+09:00",
+    "issue": "2026-12-03-0700"
+  },
+  {
+    "topic_key": "japan-korea-currency-swap-10bn-20261201",
+    "url_normalized": "mof.go.jp/english/policy/international_policy/financial_cooperation_in_asia/bsa/20261127203257.html",
+    "title": "日韓、100億ドルの通貨スワップを3年間延長",
+    "source": "日本財務省・韓国企画財政部",
+    "first_seen": "2026-12-03T07:00:00+09:00",
+    "issue": "2026-12-03-0700"
+  },
+  {
+    "topic_key": "canada-q3-2026-gdp-2-2-annualized",
+    "url_normalized": "statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+    "title": "カナダの7～9月期GDP、年率2.2%成長",
+    "source": "カナダ統計局・Reuters",
+    "first_seen": "2026-12-03T07:00:00+09:00",
+    "issue": "2026-12-03-0700"
+  },
+  {
+    "topic_key": "euro-area-november-2026-inflation-3-7",
+    "url_normalized": "ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap",
+    "title": "ユーロ圏の11月物価、前年比3.7%へ鈍化",
+    "source": "Eurostat・Reuters",
+    "first_seen": "2026-12-03T07:00:00+09:00",
+    "issue": "2026-12-03-0700"
+  },
+  {
+    "topic_key": "us-october-jolts-november-adp-20261202",
+    "url_normalized": "bls.gov/news.Release/jolts.htm",
+    "title": "米雇用、求人は増加も民間雇用の伸びは7万6,000人",
+    "source": "米労働統計局・ADP・Reuters",
+    "first_seen": "2026-12-03T07:00:00+09:00",
+    "issue": "2026-12-03-0700"
+  },
+  {
+    "topic_key": "marvell-fy2027-q3-revenue-ai-20261201",
+    "url_normalized": "sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+    "title": "Marvell、AI需要で四半期売上高が52%増",
+    "source": "Marvell・Reuters",
+    "first_seen": "2026-12-03T07:00:00+09:00",
+    "issue": "2026-12-03-0700"
   }
 ]

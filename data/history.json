@@ -2792,7 +2792,7 @@
       "issue_id": "2026-12-01-0700",
       "published_at": "2026-12-01T07:00:00+09:00",
       "topic_count": 7,
-      "html_path": "docs/index.html",
+      "html_path": "docs/archive/2026-12-01-0700.html",
       "topics": [
         "boj-ueda-december-rate-decision-20261130",
         "japan-october-2026-industrial-output-minus-1-6",
@@ -2801,6 +2801,20 @@
         "opecplus-2027-output-baselines-deferred-20261129",
         "clariant-ashland-acquisition-4-7bn-20261130",
         "us-stocks-november-2026-monthly-losses"
+      ]
+    },
+    {
+      "issue_id": "2026-12-03-0700",
+      "published_at": "2026-12-03T07:00:00+09:00",
+      "topic_count": 6,
+      "html_path": "docs/index.html",
+      "topics": [
+        "japan-q3-2026-corporate-capex-5-4",
+        "japan-korea-currency-swap-10bn-20261201",
+        "canada-q3-2026-gdp-2-2-annualized",
+        "euro-area-november-2026-inflation-3-7",
+        "us-october-jolts-november-adp-20261202",
+        "marvell-fy2027-q3-revenue-ai-20261201"
       ]
     }
   ]

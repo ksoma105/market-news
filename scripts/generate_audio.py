@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib import error, parse, request
 
-ISSUE = re.compile(r"\d{4}-\d{2}-\d{2}-(?:0600|1200|2200)")
+ISSUE = re.compile(r"\d{4}-\d{2}-\d{2}-(?:0600|0700|1200|2200)")
 ERROR_REASONS = {
     "quota_exceeded": "quota_exceeded",
     "insufficient_credits": "quota_exceeded",
@@ -33,7 +33,7 @@ class NarrationLink(HTMLParser):
     def handle_starttag(self, tag, attrs):
         href = dict(attrs).get("href", "")
         if tag == "a":
-            match = re.fullmatch(r"narration/(\d{4}-\d{2}-\d{2}-(?:0600|1200|2200))\.txt", href)
+            match = re.fullmatch(rf"narration/({ISSUE.pattern})\.txt", href)
             if match:
                 self.issues.add(match.group(1))
 

@@ -2,7 +2,7 @@
   const script = document.currentScript;
   const root = new URL('../', script.src);
   const link = Array.from(document.querySelectorAll('a[href]')).find(a =>
-    /(?:^|\/)narration\/\d{4}-\d{2}-\d{2}-(?:0600|1200|2200)\.txt$/.test(a.getAttribute('href')));
+    /(?:^|\/)narration\/\d{4}-\d{2}-\d{2}-(?:0600|0700|1200|2200)\.txt$/.test(a.getAttribute('href')));
   if (!link) return;
   const issue = link.getAttribute('href').match(/(\d{4}-\d{2}-\d{2}-\d{4})\.txt$/)[1];
   const section = document.createElement('section');

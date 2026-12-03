@@ -103,6 +103,19 @@ class AudioTests(unittest.TestCase):
             out.write('<a href="archive/2026-10-02-0600.html">過去号</a>')
         self.assertEqual(current_issue(self.root), self.issue)
 
+    def test_current_and_legacy_slots_are_recognized_and_generated(self):
+        for slot in ('0700', '0600', '1200', '2200'):
+            with self.subTest(slot=slot):
+                issue = '2026-12-03-' + slot
+                (self.root / 'docs/index.html').write_text(
+                    f'<a href="narration/{issue}.txt">原稿</a>', encoding='utf-8')
+                (self.root / 'docs/narration' / f'{issue}.txt').write_text(
+                    '本日の経済ニュースです。', encoding='utf-8')
+                self.assertEqual(current_issue(self.root), issue)
+                state = generate(self.root, issue, self.env, self.convert, self.validate)
+                self.assertEqual(state['status'], 'ready')
+                self.assertEqual(state['file'], f'{issue}.mp3')
+
     def test_ambiguous_issue_is_rejected(self):
         with (self.root / 'docs/index.html').open('a', encoding='utf-8') as out:
             out.write('<a href="narration/2026-10-02-2200.txt">原稿</a>')

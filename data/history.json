@@ -2807,7 +2807,7 @@
       "issue_id": "2026-12-03-0700",
       "published_at": "2026-12-03T07:00:00+09:00",
       "topic_count": 6,
-      "html_path": "docs/index.html",
+      "html_path": "docs/archive/2026-12-03-0700.html",
       "topics": [
         "japan-q3-2026-corporate-capex-5-4",
         "japan-korea-currency-swap-10bn-20261201",
@@ -2815,6 +2815,20 @@
         "euro-area-november-2026-inflation-3-7",
         "us-october-jolts-november-adp-20261202",
         "marvell-fy2027-q3-revenue-ai-20261201"
+      ]
+    },
+    {
+      "issue_id": "2026-12-05-0700",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "topic_count": 6,
+      "html_path": "docs/index.html",
+      "topics": [
+        "japan-quarterly-gdp-cpi-outlook-20261203",
+        "us-november-2026-payrolls-minus-6000",
+        "canada-november-2026-employment-plus-24000",
+        "us-november-2026-services-pmi-55-8",
+        "euro-area-october-2026-retail-plus-0-4",
+        "oil-us-inventories-production-gulf-attacks-20261203"
       ]
     }
   ]

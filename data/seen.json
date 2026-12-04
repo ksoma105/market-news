@@ -1,61 +1,5 @@
 [
   {
-    "topic_key": "boj-ueda-december-rate-decision-20261130",
-    "url_normalized": "boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
-    "title": "日銀総裁、12月会合を含め適切に判断と発言",
-    "source": "日本銀行・Reuters",
-    "first_seen": "2026-12-01T07:00:00+09:00",
-    "issue": "2026-12-01-0700"
-  },
-  {
-    "topic_key": "japan-october-2026-industrial-output-minus-1-6",
-    "url_normalized": "reuters.com/markets/asia/japan-october-factory-output-falls-16-month-on-month-2026-11-30",
-    "title": "日本の10月鉱工業生産、前月比1.6%低下",
-    "source": "Reuters",
-    "first_seen": "2026-12-01T07:00:00+09:00",
-    "issue": "2026-12-01-0700"
-  },
-  {
-    "topic_key": "china-november-2026-official-manufacturing-pmi-49-4",
-    "url_normalized": "stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html",
-    "title": "中国の11月製造業PMI、49.4で縮小圏",
-    "source": "中国国家統計局・Reuters",
-    "first_seen": "2026-12-01T07:00:00+09:00",
-    "issue": "2026-12-01-0700"
-  },
-  {
-    "topic_key": "germany-november-2026-cpi-2-6",
-    "url_normalized": "destatis.de/EN/Press/2026/11/PE26_417_611.html",
-    "title": "ドイツの11月消費者物価、前年比2.6%上昇",
-    "source": "ドイツ連邦統計局・Reuters",
-    "first_seen": "2026-12-01T07:00:00+09:00",
-    "issue": "2026-12-01-0700"
-  },
-  {
-    "topic_key": "opecplus-2027-output-baselines-deferred-20261129",
-    "url_normalized": "opec.org/pr-detail/628-29-november-2026.html",
-    "title": "OPECプラス、2027年の生産水準決定を先送り",
-    "source": "OPEC・Reuters配信",
-    "first_seen": "2026-12-01T07:00:00+09:00",
-    "issue": "2026-12-01-0700"
-  },
-  {
-    "topic_key": "clariant-ashland-acquisition-4-7bn-20261130",
-    "url_normalized": "clariant.com/en/corporate/news/2026/11/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-div",
-    "title": "クラリアント、アシュランドを47億ドルで買収へ",
-    "source": "Clariant・Reuters",
-    "first_seen": "2026-12-01T07:00:00+09:00",
-    "issue": "2026-12-01-0700"
-  },
-  {
-    "topic_key": "us-stocks-november-2026-monthly-losses",
-    "url_normalized": "reuters.com/world/china/global-markets-global-markets-2026-11-30",
-    "title": "米国株、11月はS&P500が3.1%安",
-    "source": "Reuters",
-    "first_seen": "2026-12-01T07:00:00+09:00",
-    "issue": "2026-12-01-0700"
-  },
-  {
     "topic_key": "japan-q3-2026-corporate-capex-5-4",
     "url_normalized": "mof.go.jp/english/pri/reference/ssc/r8.7-9.pdf",
     "title": "日本の7～9月期設備投資、前年比5.4%増",
@@ -102,5 +46,53 @@
     "source": "Marvell・Reuters",
     "first_seen": "2026-12-03T07:00:00+09:00",
     "issue": "2026-12-03-0700"
+  },
+  {
+    "topic_key": "japan-quarterly-gdp-cpi-outlook-20261203",
+    "url_normalized": "reuters.com/markets/asia/japan-panel-warns-risks-growth-signals-scope-spending-2026-12-03",
+    "title": "政府、実質GDPと物価の四半期見通し更新を準備",
+    "source": "内閣府・Reuters",
+    "first_seen": "2026-12-05T07:00:00+09:00",
+    "issue": "2026-12-05-0700"
+  },
+  {
+    "topic_key": "us-november-2026-payrolls-minus-6000",
+    "url_normalized": "bls.gov/news.release/empsit.nr0.htm",
+    "title": "米11月雇用、非農業部門で6,000人減",
+    "source": "米労働統計局",
+    "first_seen": "2026-12-05T07:00:00+09:00",
+    "issue": "2026-12-05-0700"
+  },
+  {
+    "topic_key": "canada-november-2026-employment-plus-24000",
+    "url_normalized": "statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+    "title": "カナダ11月雇用、2万4,000人増",
+    "source": "カナダ統計局",
+    "first_seen": "2026-12-05T07:00:00+09:00",
+    "issue": "2026-12-05-0700"
+  },
+  {
+    "topic_key": "us-november-2026-services-pmi-55-8",
+    "url_normalized": "d2233.cms.socastsrm.com/2026/12/03/us-services-sector-activity-rises-in-november-as-orders-jump-to-near-five-year-high",
+    "title": "米サービス業PMI、11月は55.8へ上昇",
+    "source": "Reuters配信",
+    "first_seen": "2026-12-05T07:00:00+09:00",
+    "issue": "2026-12-05-0700"
+  },
+  {
+    "topic_key": "euro-area-october-2026-retail-plus-0-4",
+    "url_normalized": "ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
+    "title": "ユーロ圏の10月小売、前月比0.4%増",
+    "source": "Eurostat",
+    "first_seen": "2026-12-05T07:00:00+09:00",
+    "issue": "2026-12-05-0700"
+  },
+  {
+    "topic_key": "oil-us-inventories-production-gulf-attacks-20261203",
+    "url_normalized": "reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03",
+    "title": "原油、米在庫増と過去最高の生産で2ドル超下落",
+    "source": "Reuters",
+    "first_seen": "2026-12-05T07:00:00+09:00",
+    "issue": "2026-12-05-0700"
   }
 ]

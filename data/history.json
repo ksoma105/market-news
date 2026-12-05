@@ -2821,7 +2821,7 @@
       "issue_id": "2026-12-05-0700",
       "published_at": "2026-12-05T07:00:00+09:00",
       "topic_count": 6,
-      "html_path": "docs/index.html",
+      "html_path": "docs/archive/2026-12-05-0700.html",
       "topics": [
         "japan-quarterly-gdp-cpi-outlook-20261203",
         "us-november-2026-payrolls-minus-6000",
@@ -2829,6 +2829,20 @@
         "us-november-2026-services-pmi-55-8",
         "euro-area-october-2026-retail-plus-0-4",
         "oil-us-inventories-production-gulf-attacks-20261203"
+      ]
+    },
+    {
+      "issue_id": "2026-12-06-0700",
+      "published_at": "2026-12-06T07:00:00+09:00",
+      "topic_count": 6,
+      "html_path": "docs/index.html",
+      "topics": [
+        "india-rbi-december-2026-repo-hike-6-percent",
+        "us-december-2026-consumer-sentiment-55-7",
+        "fao-november-2026-food-price-index-132",
+        "oracle-cds-bond-yields-record-20261204",
+        "bitcoin-down-13-8-percent-20261205",
+        "brazil-november-2026-trade-surplus-7-66bn"
       ]
     }
   ]

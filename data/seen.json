@@ -1,53 +1,5 @@
 [
   {
-    "topic_key": "japan-q3-2026-corporate-capex-5-4",
-    "url_normalized": "mof.go.jp/english/pri/reference/ssc/r8.7-9.pdf",
-    "title": "日本の7～9月期設備投資、前年比5.4%増",
-    "source": "財務省・Reuters",
-    "first_seen": "2026-12-03T07:00:00+09:00",
-    "issue": "2026-12-03-0700"
-  },
-  {
-    "topic_key": "japan-korea-currency-swap-10bn-20261201",
-    "url_normalized": "mof.go.jp/english/policy/international_policy/financial_cooperation_in_asia/bsa/20261127203257.html",
-    "title": "日韓、100億ドルの通貨スワップを3年間延長",
-    "source": "日本財務省・韓国企画財政部",
-    "first_seen": "2026-12-03T07:00:00+09:00",
-    "issue": "2026-12-03-0700"
-  },
-  {
-    "topic_key": "canada-q3-2026-gdp-2-2-annualized",
-    "url_normalized": "statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
-    "title": "カナダの7～9月期GDP、年率2.2%成長",
-    "source": "カナダ統計局・Reuters",
-    "first_seen": "2026-12-03T07:00:00+09:00",
-    "issue": "2026-12-03-0700"
-  },
-  {
-    "topic_key": "euro-area-november-2026-inflation-3-7",
-    "url_normalized": "ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap",
-    "title": "ユーロ圏の11月物価、前年比3.7%へ鈍化",
-    "source": "Eurostat・Reuters",
-    "first_seen": "2026-12-03T07:00:00+09:00",
-    "issue": "2026-12-03-0700"
-  },
-  {
-    "topic_key": "us-october-jolts-november-adp-20261202",
-    "url_normalized": "bls.gov/news.Release/jolts.htm",
-    "title": "米雇用、求人は増加も民間雇用の伸びは7万6,000人",
-    "source": "米労働統計局・ADP・Reuters",
-    "first_seen": "2026-12-03T07:00:00+09:00",
-    "issue": "2026-12-03-0700"
-  },
-  {
-    "topic_key": "marvell-fy2027-q3-revenue-ai-20261201",
-    "url_normalized": "sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
-    "title": "Marvell、AI需要で四半期売上高が52%増",
-    "source": "Marvell・Reuters",
-    "first_seen": "2026-12-03T07:00:00+09:00",
-    "issue": "2026-12-03-0700"
-  },
-  {
     "topic_key": "japan-quarterly-gdp-cpi-outlook-20261203",
     "url_normalized": "reuters.com/markets/asia/japan-panel-warns-risks-growth-signals-scope-spending-2026-12-03",
     "title": "政府、実質GDPと物価の四半期見通し更新を準備",
@@ -94,5 +46,53 @@
     "source": "Reuters",
     "first_seen": "2026-12-05T07:00:00+09:00",
     "issue": "2026-12-05-0700"
+  },
+  {
+    "topic_key": "india-rbi-december-2026-repo-hike-6-percent",
+    "url_normalized": "rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+    "title": "インド中銀、政策金利を0.5ポイント引き上げ6.0%に",
+    "source": "インド準備銀行",
+    "first_seen": "2026-12-06T07:00:00+09:00",
+    "issue": "2026-12-06-0700"
+  },
+  {
+    "topic_key": "us-december-2026-consumer-sentiment-55-7",
+    "url_normalized": "sca.isr.umich.edu",
+    "title": "米12月消費者心理、速報値55.7へ改善",
+    "source": "ミシガン大学",
+    "first_seen": "2026-12-06T07:00:00+09:00",
+    "issue": "2026-12-06-0700"
+  },
+  {
+    "topic_key": "fao-november-2026-food-price-index-132",
+    "url_normalized": "fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
+    "title": "世界食料価格、11月は前月比1.3%低下",
+    "source": "国連食糧農業機関",
+    "first_seen": "2026-12-06T07:00:00+09:00",
+    "issue": "2026-12-06-0700"
+  },
+  {
+    "topic_key": "oracle-cds-bond-yields-record-20261204",
+    "url_normalized": "investing.com/news/stock-market-news/oracles-fiveyear-cds-widens-to-new-peak-bond-yield-hits-record-high-5067707",
+    "title": "Oracleの信用コスト上昇、5年CDSは過去最高",
+    "source": "Reuters配信・Oracle",
+    "first_seen": "2026-12-06T07:00:00+09:00",
+    "issue": "2026-12-06-0700"
+  },
+  {
+    "topic_key": "bitcoin-down-13-8-percent-20261205",
+    "url_normalized": "investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949",
+    "title": "ビットコイン、12月5日に一時13.8%安",
+    "source": "Reuters配信・Barron's",
+    "first_seen": "2026-12-06T07:00:00+09:00",
+    "issue": "2026-12-06-0700"
+  },
+  {
+    "topic_key": "brazil-november-2026-trade-surplus-7-66bn",
+    "url_normalized": "investing.com/news/economic-indicators/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports-5067866",
+    "title": "ブラジル11月貿易黒字、前年比33%増",
+    "source": "Reuters配信・ブラジル開発産業貿易サービス省",
+    "first_seen": "2026-12-06T07:00:00+09:00",
+    "issue": "2026-12-06-0700"
   }
 ]

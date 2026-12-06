@@ -2835,7 +2835,7 @@
       "issue_id": "2026-12-06-0700",
       "published_at": "2026-12-06T07:00:00+09:00",
       "topic_count": 6,
-      "html_path": "docs/index.html",
+      "html_path": "docs/archive/2026-12-06-0700.html",
       "topics": [
         "india-rbi-december-2026-repo-hike-6-percent",
         "us-december-2026-consumer-sentiment-55-7",
@@ -2843,6 +2843,19 @@
         "oracle-cds-bond-yields-record-20261204",
         "bitcoin-down-13-8-percent-20261205",
         "brazil-november-2026-trade-surplus-7-66bn"
+      ]
+    },
+    {
+      "issue_id": "2026-12-07-0700",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "topic_count": 5,
+      "html_path": "docs/index.html",
+      "topics": [
+        "boj-december-2026-reported-rate-hike-1-5",
+        "ukraine-imf-eff-reviews-1-6bn-20261206",
+        "saudi-aramco-january-2027-asia-osp-cut",
+        "china-ai-training-data-compliance-60pct-20261206",
+        "meta-australia-under16-accounts-1-536m-20261206"
       ]
     }
   ]

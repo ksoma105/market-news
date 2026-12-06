@@ -94,5 +94,45 @@
     "source": "Reuters配信・ブラジル開発産業貿易サービス省",
     "first_seen": "2026-12-06T07:00:00+09:00",
     "issue": "2026-12-06-0700"
+  },
+  {
+    "topic_key": "boj-december-2026-reported-rate-hike-1-5",
+    "url_normalized": "investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
+    "title": "日銀、12月会合で政策金利1.5%への引き上げを検討か",
+    "source": "Reuters配信・日本銀行",
+    "first_seen": "2026-12-07T07:00:00+09:00",
+    "issue": "2026-12-07-0700"
+  },
+  {
+    "topic_key": "ukraine-imf-eff-reviews-1-6bn-20261206",
+    "url_normalized": "mof.gov.ua/en/news/ukraine_and_the_imf_have_reached_a_staff-level_agreement_on_the_second_and_third_reviews_of_the_eff_program-6061",
+    "title": "ウクライナとIMF、約16億ドル融資へスタッフ合意",
+    "source": "ウクライナ財務省・IMF",
+    "first_seen": "2026-12-07T07:00:00+09:00",
+    "issue": "2026-12-07-0700"
+  },
+  {
+    "topic_key": "saudi-aramco-january-2027-asia-osp-cut",
+    "url_normalized": "businesstimes.com.sg/international/saudi-arabia-cuts-january-crude-prices-asia-decades-low-document-shows",
+    "title": "サウジ、アジア向け1月原油価格を2003年以降の最低水準に",
+    "source": "Reuters配信",
+    "first_seen": "2026-12-07T07:00:00+09:00",
+    "issue": "2026-12-07-0700"
+  },
+  {
+    "topic_key": "china-ai-training-data-compliance-60pct-20261206",
+    "url_normalized": "zaobao.com.sg/en/news/china/chinas-cyber-security-police-find-ai-training-data-compliance-issues-over-60-firms-inspected",
+    "title": "中国、検査対象AI企業の6割超で学習データの問題",
+    "source": "中国公安部発表・聯合早報",
+    "first_seen": "2026-12-07T07:00:00+09:00",
+    "issue": "2026-12-07-0700"
+  },
+  {
+    "topic_key": "meta-australia-under16-accounts-1-536m-20261206",
+    "url_normalized": "investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+    "title": "Meta、豪州の16歳未満アカウント153万件超を遮断",
+    "source": "Reuters配信・The Guardian",
+    "first_seen": "2026-12-07T07:00:00+09:00",
+    "issue": "2026-12-07-0700"
   }
 ]

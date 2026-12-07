@@ -1,53 +1,5 @@
 [
   {
-    "topic_key": "japan-quarterly-gdp-cpi-outlook-20261203",
-    "url_normalized": "reuters.com/markets/asia/japan-panel-warns-risks-growth-signals-scope-spending-2026-12-03",
-    "title": "政府、実質GDPと物価の四半期見通し更新を準備",
-    "source": "内閣府・Reuters",
-    "first_seen": "2026-12-05T07:00:00+09:00",
-    "issue": "2026-12-05-0700"
-  },
-  {
-    "topic_key": "us-november-2026-payrolls-minus-6000",
-    "url_normalized": "bls.gov/news.release/empsit.nr0.htm",
-    "title": "米11月雇用、非農業部門で6,000人減",
-    "source": "米労働統計局",
-    "first_seen": "2026-12-05T07:00:00+09:00",
-    "issue": "2026-12-05-0700"
-  },
-  {
-    "topic_key": "canada-november-2026-employment-plus-24000",
-    "url_normalized": "statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
-    "title": "カナダ11月雇用、2万4,000人増",
-    "source": "カナダ統計局",
-    "first_seen": "2026-12-05T07:00:00+09:00",
-    "issue": "2026-12-05-0700"
-  },
-  {
-    "topic_key": "us-november-2026-services-pmi-55-8",
-    "url_normalized": "d2233.cms.socastsrm.com/2026/12/03/us-services-sector-activity-rises-in-november-as-orders-jump-to-near-five-year-high",
-    "title": "米サービス業PMI、11月は55.8へ上昇",
-    "source": "Reuters配信",
-    "first_seen": "2026-12-05T07:00:00+09:00",
-    "issue": "2026-12-05-0700"
-  },
-  {
-    "topic_key": "euro-area-october-2026-retail-plus-0-4",
-    "url_normalized": "ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
-    "title": "ユーロ圏の10月小売、前月比0.4%増",
-    "source": "Eurostat",
-    "first_seen": "2026-12-05T07:00:00+09:00",
-    "issue": "2026-12-05-0700"
-  },
-  {
-    "topic_key": "oil-us-inventories-production-gulf-attacks-20261203",
-    "url_normalized": "reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03",
-    "title": "原油、米在庫増と過去最高の生産で2ドル超下落",
-    "source": "Reuters",
-    "first_seen": "2026-12-05T07:00:00+09:00",
-    "issue": "2026-12-05-0700"
-  },
-  {
     "topic_key": "india-rbi-december-2026-repo-hike-6-percent",
     "url_normalized": "rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
     "title": "インド中銀、政策金利を0.5ポイント引き上げ6.0%に",
@@ -134,5 +86,53 @@
     "source": "Reuters配信・The Guardian",
     "first_seen": "2026-12-07T07:00:00+09:00",
     "issue": "2026-12-07-0700"
+  },
+  {
+    "topic_key": "japan-october-2026-coincident-index-119-2",
+    "url_normalized": "esri.cao.go.jp/jp/stat/di/202610psummary.pdf",
+    "title": "日本の10月景気一致指数、2カ月連続上昇",
+    "source": "内閣府",
+    "first_seen": "2026-12-08T07:00:00+09:00",
+    "issue": "2026-12-08-0700"
+  },
+  {
+    "topic_key": "ny-fed-november-2026-inflation-expectations-3-5",
+    "url_normalized": "newyorkfed.org/newsevents/news/research/2026/20261207",
+    "title": "米1年先インフレ期待、11月は3.5%へ低下",
+    "source": "ニューヨーク連銀",
+    "first_seen": "2026-12-08T07:00:00+09:00",
+    "issue": "2026-12-08-0700"
+  },
+  {
+    "topic_key": "us-october-2026-consumer-credit-1-4",
+    "url_normalized": "federalreserve.gov/releases/g19/current",
+    "title": "米10月消費者信用、年率1.4%増に減速",
+    "source": "米連邦準備制度理事会",
+    "first_seen": "2026-12-08T07:00:00+09:00",
+    "issue": "2026-12-08-0700"
+  },
+  {
+    "topic_key": "uk-switzerland-fta-services-20261207",
+    "url_normalized": "gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland",
+    "title": "英国とスイス、サービスを柱とするFTAに署名",
+    "source": "英国政府",
+    "first_seen": "2026-12-08T07:00:00+09:00",
+    "issue": "2026-12-08-0700"
+  },
+  {
+    "topic_key": "ecb-frontier-ai-cyber-action-plans-review-20261207",
+    "url_normalized": "bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.ga.html",
+    "title": "ECB、先端AIのサイバー脅威に対する銀行計画を審査",
+    "source": "ECB銀行監督・Reuters",
+    "first_seen": "2026-12-08T07:00:00+09:00",
+    "issue": "2026-12-08-0700"
+  },
+  {
+    "topic_key": "glencore-copper-growth-marketing-ebit-20261207",
+    "url_normalized": "lse.co.uk/rns/GLEN/december-2026-investor-update-eg95sol3bxd1otx.html",
+    "title": "Glencore、銅増産計画を前倒しし取引部門見通しを上方修正",
+    "source": "Glencore・Reuters",
+    "first_seen": "2026-12-08T07:00:00+09:00",
+    "issue": "2026-12-08-0700"
   }
 ]

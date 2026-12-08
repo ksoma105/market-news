@@ -2862,7 +2862,7 @@
       "issue_id": "2026-12-08-0700",
       "published_at": "2026-12-08T07:00:00+09:00",
       "topic_count": 6,
-      "html_path": "docs/index.html",
+      "html_path": "docs/archive/2026-12-08-0700.html",
       "topics": [
         "japan-october-2026-coincident-index-119-2",
         "ny-fed-november-2026-inflation-expectations-3-5",
@@ -2870,6 +2870,20 @@
         "uk-switzerland-fta-services-20261207",
         "ecb-frontier-ai-cyber-action-plans-review-20261207",
         "glencore-copper-growth-marketing-ebit-20261207"
+      ]
+    },
+    {
+      "issue_id": "2026-12-09-0700",
+      "published_at": "2026-12-09T07:00:00+09:00",
+      "topic_count": 6,
+      "html_path": "docs/index.html",
+      "topics": [
+        "japan-q3-2026-gdp-second-estimate-minus-0-8",
+        "china-november-2026-trade-surplus-1-16tn",
+        "us-october-2026-trade-deficit-120-3bn",
+        "rba-december-2026-hold-4-85",
+        "volkswagen-2026-restructuring-15k-3-5bn",
+        "microsoft-frontier-ai-mandatory-testing-20261208"
       ]
     }
   ]

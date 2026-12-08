@@ -1,53 +1,5 @@
 [
   {
-    "topic_key": "india-rbi-december-2026-repo-hike-6-percent",
-    "url_normalized": "rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
-    "title": "インド中銀、政策金利を0.5ポイント引き上げ6.0%に",
-    "source": "インド準備銀行",
-    "first_seen": "2026-12-06T07:00:00+09:00",
-    "issue": "2026-12-06-0700"
-  },
-  {
-    "topic_key": "us-december-2026-consumer-sentiment-55-7",
-    "url_normalized": "sca.isr.umich.edu",
-    "title": "米12月消費者心理、速報値55.7へ改善",
-    "source": "ミシガン大学",
-    "first_seen": "2026-12-06T07:00:00+09:00",
-    "issue": "2026-12-06-0700"
-  },
-  {
-    "topic_key": "fao-november-2026-food-price-index-132",
-    "url_normalized": "fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
-    "title": "世界食料価格、11月は前月比1.3%低下",
-    "source": "国連食糧農業機関",
-    "first_seen": "2026-12-06T07:00:00+09:00",
-    "issue": "2026-12-06-0700"
-  },
-  {
-    "topic_key": "oracle-cds-bond-yields-record-20261204",
-    "url_normalized": "investing.com/news/stock-market-news/oracles-fiveyear-cds-widens-to-new-peak-bond-yield-hits-record-high-5067707",
-    "title": "Oracleの信用コスト上昇、5年CDSは過去最高",
-    "source": "Reuters配信・Oracle",
-    "first_seen": "2026-12-06T07:00:00+09:00",
-    "issue": "2026-12-06-0700"
-  },
-  {
-    "topic_key": "bitcoin-down-13-8-percent-20261205",
-    "url_normalized": "investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949",
-    "title": "ビットコイン、12月5日に一時13.8%安",
-    "source": "Reuters配信・Barron's",
-    "first_seen": "2026-12-06T07:00:00+09:00",
-    "issue": "2026-12-06-0700"
-  },
-  {
-    "topic_key": "brazil-november-2026-trade-surplus-7-66bn",
-    "url_normalized": "investing.com/news/economic-indicators/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports-5067866",
-    "title": "ブラジル11月貿易黒字、前年比33%増",
-    "source": "Reuters配信・ブラジル開発産業貿易サービス省",
-    "first_seen": "2026-12-06T07:00:00+09:00",
-    "issue": "2026-12-06-0700"
-  },
-  {
     "topic_key": "boj-december-2026-reported-rate-hike-1-5",
     "url_normalized": "investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
     "title": "日銀、12月会合で政策金利1.5%への引き上げを検討か",
@@ -134,5 +86,53 @@
     "source": "Glencore・Reuters",
     "first_seen": "2026-12-08T07:00:00+09:00",
     "issue": "2026-12-08-0700"
+  },
+  {
+    "topic_key": "japan-q3-2026-gdp-second-estimate-minus-0-8",
+    "url_normalized": "esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf",
+    "title": "日本の7〜9月期GDP、年率0.8%減へ下方改定",
+    "source": "内閣府・Reuters",
+    "first_seen": "2026-12-09T07:00:00+09:00",
+    "issue": "2026-12-09-0700"
+  },
+  {
+    "topic_key": "china-november-2026-trade-surplus-1-16tn",
+    "url_normalized": "english.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html",
+    "title": "中国、1〜11月の貿易黒字が1.16兆ドルに拡大",
+    "source": "中国政府・Reuters・AP",
+    "first_seen": "2026-12-09T07:00:00+09:00",
+    "issue": "2026-12-09-0700"
+  },
+  {
+    "topic_key": "us-october-2026-trade-deficit-120-3bn",
+    "url_normalized": "bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "title": "米10月貿易赤字、15%増の1,203億ドル",
+    "source": "米商務省・Reuters",
+    "first_seen": "2026-12-09T07:00:00+09:00",
+    "issue": "2026-12-09-0700"
+  },
+  {
+    "topic_key": "rba-december-2026-hold-4-85",
+    "url_normalized": "rba.gov.au/media-releases/2026/mr-26-33.html",
+    "title": "豪中銀、政策金利を4.85%で据え置き",
+    "source": "豪州準備銀行・Reuters",
+    "first_seen": "2026-12-09T07:00:00+09:00",
+    "issue": "2026-12-09-0700"
+  },
+  {
+    "topic_key": "volkswagen-2026-restructuring-15k-3-5bn",
+    "url_normalized": "volkswagen-group.com/en/press-releases/volkswagen-group-accelerates-implementation-of-future-plan-and-raises-forecast-for-2026-20906",
+    "title": "Volkswagen、1万5,000人規模の人員削減策を加速",
+    "source": "Volkswagen・Reuters",
+    "first_seen": "2026-12-09T07:00:00+09:00",
+    "issue": "2026-12-09-0700"
+  },
+  {
+    "topic_key": "microsoft-frontier-ai-mandatory-testing-20261208",
+    "url_normalized": "blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+    "title": "Microsoft、先端AIの政府安全評価を義務化するよう提案",
+    "source": "Microsoft・Reuters",
+    "first_seen": "2026-12-09T07:00:00+09:00",
+    "issue": "2026-12-09-0700"
   }
 ]
